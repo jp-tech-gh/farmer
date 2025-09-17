@@ -1,0 +1,237 @@
+[
+  {
+    "timestamp": "2025-09-17T00:22:54.805156",
+    "crop": "beetroot",
+    "disease": "healthy"
+  },
+  {
+    "timestamp": "2025-09-17T00:23:19.198616",
+    "crop": "orange",
+    "disease": "citrus canker"
+  },
+  {
+    "timestamp": "2025-09-17T00:27:34.791924",
+    "crop": "tomato",
+    "disease": "healthy"
+  },
+  {
+    "timestamp": "2025-09-17T00:28:05.315472",
+    "crop": "orange",
+    "disease": "citrus canker"
+  },
+  {
+    "timestamp": "2025-09-17T00:29:27.843447",
+    "crop": "tomato",
+    "disease": "healthy"
+  },
+  {
+    "timestamp": "2025-09-17T00:30:05.832285",
+    "crop": "orange",
+    "disease": "citrus canker"
+  },
+  {
+    "timestamp": "2025-09-17T00:31:39.733194",
+    "crop": "orange",
+    "disease": "citrus canker"
+  },
+  {
+    "timestamp": "2025-09-17T00:33:05.926867",
+    "crop": "tomato",
+    "disease": "healthy"
+  },
+  {
+    "timestamp": "2025-09-17T00:34:31.974158",
+    "crop": "beetroot",
+    "disease": "healthy"
+  },
+  {
+    "timestamp": "2025-09-17T00:36:28.459559",
+    "crop": "tomato",
+    "disease": "disease present"
+  },
+  {
+    "timestamp": "2025-09-17T00:38:31.316637",
+    "crop": "tomato",
+    "disease": "healthy"
+  },
+  {
+    "timestamp": "2025-09-17T00:40:02.525184",
+    "crop": "orange",
+    "disease": "citrus canker"
+  },
+  {
+    "timestamp": "2025-09-17T00:40:57.820460",
+    "crop": "tomato",
+    "disease": "healthy"
+  },
+  {
+    "timestamp": "2025-09-17T00:42:27.779141",
+    "crop": "orange",
+    "disease": "citrus canker"
+  },
+  {
+    "timestamp": "2025-09-17T00:43:58.867227",
+    "crop": "beetroot",
+    "disease": "healthy"
+  },
+  {
+    "timestamp": "2025-09-17T00:45:38.317481",
+    "crop": "orange",
+    "disease": "citrus canker"
+  },
+  {
+    "timestamp": "2025-09-17T00:48:00.636563",
+    "crop": "orange",
+    "disease": "citrus canker"
+  },
+  {
+    "timestamp": "2025-09-17T00:49:40.022644",
+    "crop": "orange",
+    "disease": "citrus canker"
+  },
+  {
+    "timestamp": "2025-09-17T00:50:34.390749",
+    "crop": "orange",
+    "disease": "citrus canker"
+  },
+  {
+    "timestamp": "2025-09-17T00:55:41.134445",
+    "crop": "orange",
+    "disease": "citrus canker"
+  },
+  {
+    "timestamp": "2025-09-17T01:08:45.116315",
+    "crop": "orange",
+    "disease": "citrus canker"
+  },
+  {
+    "timestamp": "2025-09-17T01:12:17.626744",
+    "crop": "tomato",
+    "disease": "disease present"
+  },
+  {
+    "timestamp": "2025-09-17T11:54:50.108118",
+    "crop": "tomato",
+    "disease": "healthy"
+  },
+  {
+    "timestamp": "2025-09-17T13:33:51.203239",
+    "crop": "beetroot",
+    "disease": "healthy"
+  },
+  {
+    "timestamp": "2025-09-17T13:34:14.816493",
+    "crop": "orange",
+    "disease": "citrus canker"
+  },
+  {
+    "timestamp": "2025-09-17T18:09:41.230083",
+    "crop": "tomato",
+    "disease": "healthy"
+  },
+  {
+    "timestamp": "2025-09-17T18:11:00.497865",
+    "crop": "tomato",
+    "disease": "healthy"
+  },
+  {
+    "timestamp": "2025-09-17T18:11:11.052391",
+    "crop": "orange",
+    "disease": "citrus canker"
+  },
+  {
+    "timestamp": "2025-09-17T18:27:35.438642",
+    "crop": "tomato",
+    "disease": "healthy"
+  },
+  {
+    "timestamp": "2025-09-17T19:21:33.235586",
+    "crop": "tomato",
+    "disease": "healthy"
+  },
+  {
+    "timestamp": "2025-09-17T19:23:41.026297",
+    "crop": "tomato",
+    "disease": "healthy"
+  },
+  {
+    "timestamp": "2025-09-17T19:31:18.863337",
+    "crop": "orange",
+    "disease": "citrus canker"
+  },
+  {
+    "timestamp": "2025-09-17T19:37:08.767023",
+    "crop": "orange",
+    "disease": "citrus canker"
+  },
+  {
+    "timestamp": "2025-09-17T19:42:48.125671",
+    "crop": "orange",
+    "disease": "citrus canker"
+  },
+  {
+    "timestamp": "2025-09-17T19:43:54.069682",
+    "crop": "orange",
+    "disease": "citrus canker"
+  },
+  {
+    "timestamp": "2025-09-17T19:48:14.784065",
+    "crop": "tomato",
+    "disease": "disease present"
+  },
+  {
+    "timestamp": "2025-09-17T19:49:35.581532",
+    "crop": "rice",
+    "disease": "healthy"
+  },
+  {
+    "timestamp": "2025-09-17T19:53:20.760455",
+    "crop": "wheat",
+    "disease": "healthy"
+  },
+  {
+    "timestamp": "2025-09-17T19:53:55.270143",
+    "crop": "rice",
+    "disease": "healthy"
+  },
+  {
+    "timestamp": "2025-09-17T19:54:31.639689",
+    "crop": "wheat",
+    "disease": "healthy"
+  },
+  {
+    "timestamp": "2025-09-17T19:54:49.644607",
+    "crop": "corn",
+    "disease": "healthy"
+  },
+  {
+    "timestamp": "2025-09-17T19:55:10.125230",
+    "crop": "tomato",
+    "disease": "healthy"
+  },
+  {
+    "timestamp": "2025-09-17T19:55:41.459715",
+    "crop": "orange",
+    "disease": "citrus canker"
+  },
+  {
+    "timestamp": "2025-09-17T19:55:51.290289",
+    "crop": "tomato",
+    "disease": "healthy"
+  },
+  {
+    "timestamp": "2025-09-17T19:56:01.734700",
+    "crop": "tomato",
+    "disease": "healthy"
+  },
+  {
+    "timestamp": "2025-09-17T19:56:22.215265",
+    "crop": "corn",
+    "disease": "healthy"
+  },
+  {
+    "timestamp": "2025-09-17T21:15:05.357663",
+    "crop": "tomato",
+    "disease": "healthy"
+  }
+]

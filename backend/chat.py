@@ -18,7 +18,7 @@ else:
     results_log = []
 
 # ------------------- OpenAI Client -------------------
-client = OpenAI(api_key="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")  # Replace with your actual key
+client = OpenAI(api_key="")  # Replace with your actual key
 
 # ------------------- FastAPI App -------------------
 app = FastAPI(title="Krishisahayak API", version="1.0")

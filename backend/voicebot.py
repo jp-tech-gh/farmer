@@ -7,7 +7,7 @@ import uuid
 import os
 
 # 🔑 Add your OpenAI API Key
-openai.api_key = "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"
+openai.api_key = ""
 
 
 app = FastAPI()
